@@ -13,9 +13,9 @@ New articles from the websites you follow, on one calm page that has an end. Fre
 
 <br>
 
-<a href="https://github.com/harshith121247/StudyBaton"><img src="./assets/studybaton.webp" alt="StudyBaton: carry your study chat from ChatGPT to Claude" width="100%"></a>
+<a href="https://github.com/harshith121247/StudyBaton"><img src="./assets/studybaton.webp" alt="StudyBaton: carry your study chat from ChatGPT to Claude or Gemini" width="100%"></a>
 
-When ChatGPT's free limit cuts off a study session, this Chrome extension carries the chat over to Claude. It keeps code, tables and maths readable, and warns you if it missed anything. No server, account or tracking.<br>
+When ChatGPT's free limit cuts off a study session, this Chrome extension carries the chat over to Claude or Gemini. It keeps code, tables and maths readable, and warns you if it missed anything. No server, account or tracking.<br>
 <sub>JavaScript, Chrome extension, no outside libraries</sub>
 
 <br>
