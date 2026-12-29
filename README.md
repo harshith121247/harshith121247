@@ -18,9 +18,8 @@ New articles from the websites you follow, on one calm page that has an end. Fre
 When ChatGPT's free limit cuts off a study session, this Chrome extension carries the chat over to Claude or Gemini. It keeps code, tables and maths readable, and warns you if it missed anything. No server, account or tracking.<br>
 <sub>JavaScript, Chrome extension, no outside libraries</sub>
 
-<br>
+<p><a name="patentiq"></a><br></p>
 
-<a name="patentiq"></a>
 <img src="./assets/patentiq.svg" alt="PatentIQ: Has someone already invented this? Every match comes with the exact sentence from the patent." width="100%">
 
 Describe an invention and it searches patents and research papers, then compares each part of your idea with what already exists. Team project. I worked on the search, ranking, claim charts and claim-writing assistant. The code is private for now.<br>
