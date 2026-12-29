@@ -1,4 +1,4 @@
-<p><a href="https://github.com/harshith121247"><img src="./assets/header-name.svg" alt="Bhupathiraju Harshith Varma" title="Bhupathiraju Harshith Varma" width="51.782%"></a><a href="https://colophonreader.app"><img src="./assets/header-colophon.svg" alt="Colophon" title="Colophon: open the app" width="7.243%"></a><a href="https://github.com/harshith121247/StudyBaton"><img src="./assets/header-studybaton.svg" alt="StudyBaton" title="StudyBaton" width="5.744%"></a><a href="https://github.com/harshith121247/SourceCam_Forensics"><img src="./assets/header-sourcecam.svg" alt="SourceCam Forensics" title="SourceCam Forensics" width="6.577%"></a><a href="https://github.com/harshith121247/bookrevive"><img src="./assets/header-bookrevive.svg" alt="BookRevive" title="BookRevive" width="5.578%"></a><a href="https://github.com/harshith121247/campuspool"><img src="./assets/header-campuspool.svg" alt="CampusPool" title="CampusPool" width="6.244%"></a><a href="https://github.com/harshith121247/Opportunities"><img src="./assets/header-opportunities.svg" alt="Opportunities" title="Opportunities" width="5.411%"></a><a href="https://github.com/harshith121247/smartHome"><img src="./assets/header-smarthome.svg" alt="Smart Home Security" title="Smart Home Security" width="11.322%"></a></p>
+<p><a href="https://github.com/harshith121247"><img src="./assets/header-name.svg" alt="Bhupathiraju Harshith Varma" title="Bhupathiraju Harshith Varma" width="46.037%"></a><a href="https://colophonreader.app"><img src="./assets/header-colophon.svg" alt="Colophon" title="Colophon: open the app" width="7.243%"></a><a href="https://github.com/harshith121247/StudyBaton"><img src="./assets/header-studybaton.svg" alt="StudyBaton" title="StudyBaton" width="5.744%"></a><a href="#patentiq"><img src="./assets/header-patentiq.svg" alt="PatentIQ" title="PatentIQ" width="5.744%"></a><a href="https://github.com/harshith121247/SourceCam_Forensics"><img src="./assets/header-sourcecam.svg" alt="SourceCam Forensics" title="SourceCam Forensics" width="6.577%"></a><a href="https://github.com/harshith121247/bookrevive"><img src="./assets/header-bookrevive.svg" alt="BookRevive" title="BookRevive" width="5.578%"></a><a href="https://github.com/harshith121247/campuspool"><img src="./assets/header-campuspool.svg" alt="CampusPool" title="CampusPool" width="6.244%"></a><a href="https://github.com/harshith121247/Opportunities"><img src="./assets/header-opportunities.svg" alt="Opportunities" title="Opportunities" width="5.411%"></a><a href="https://github.com/harshith121247/smartHome"><img src="./assets/header-smarthome.svg" alt="Smart Home Security" title="Smart Home Security" width="11.322%"></a></p>
 
 <img src="./assets/intro.svg" alt="I like building software people can use. Computer Science &amp; Engineering student, Amrita Vishwa Vidyapeetham. A camera that messages you when someone walks in. A PDF that gets its contents page back. A study chat that carries on after the free limit. A reading app that has an end." width="100%">
 
@@ -17,6 +17,14 @@ New articles from the websites you follow, on one calm page that has an end. Fre
 
 When ChatGPT's free limit cuts off a study session, this Chrome extension carries the chat over to Claude or Gemini. It keeps code, tables and maths readable, and warns you if it missed anything. No server, account or tracking.<br>
 <sub>JavaScript, Chrome extension, no outside libraries</sub>
+
+<br>
+
+<a name="patentiq"></a>
+<img src="./assets/patentiq.svg" alt="PatentIQ: Has someone already invented this? Every match comes with the exact sentence from the patent." width="100%">
+
+Describe an invention and it searches patents and research papers, then compares each part of your idea with what already exists. Team project. I worked on the search, ranking, claim charts and claim-writing assistant. The code is private for now.<br>
+<sub>Python, FastAPI, Next.js, Ollama, PatentSBERTa</sub>
 
 <br>
 
