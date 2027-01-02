@@ -43,10 +43,8 @@ Four bugs from building these, and what was actually causing them.
 | :--- | :--- |
 | **InventCite** | Describe an invention and it compares each part with existing patents and papers. I worked on search, ranking, claim charts and the claim-writing assistant (team project, private for now) |
 | **[Smart Home Security](https://github.com/harshith121247/smartHome)** | The real version of the camera above: draw a zone and get a Telegram photo when a person enters it |
-| **[DRIFT-SENSE](https://github.com/Mannava-Daasaradhi/DRIFT-SENSE)** | Finds one spot on a chip where every spot looks the same. I trained the optional re-ranking model and wrote the failure analysis (hackathon, team project) |
 | **[BookRevive](https://github.com/harshith121247/bookrevive)** | Gives a flat PDF a clickable outline, highlighted headings and a linked cheat sheet |
 | **[CampusPool](https://github.com/harshith121247/campuspool)** | Ride-sharing for Amrita Coimbatore students, where phone numbers stay hidden until the host accepts |
-| **[Opportunities](https://github.com/harshith121247/Opportunities)** | A campus board where students and faculty post projects, internships and research |
 
 ## Equipment
 
