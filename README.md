@@ -2,9 +2,9 @@
 
 ## You just walked in
 
-I'm a Computer Science student at Amrita Vishwa Vidyapeetham, and I like building software people can use. Then I go looking for where it breaks: on real chats, on a library of 5 million articles, on photos the model has never seen. Right now I'm building InventCite with my team.
+I'm a Computer Science student at Amrita Vishwa Vidyapeetham, and I like building software people can use. Then I go looking for where it breaks: on real chats, on a library of 5 million articles, on photos the model has never seen.
 
-**[LinkedIn](https://www.linkedin.com/in/harshith-varma-bh)** &nbsp;·&nbsp; **[Email](mailto:bhharshithvarma@gmail.com)** &nbsp;·&nbsp; **[Try Colophon](https://colophonreader.app)**
+**[LinkedIn](https://www.linkedin.com/in/harshith-varma-bh)** &nbsp;·&nbsp; **[Email](mailto:bhharshithvarma@gmail.com)**
 
 ## Main footage
 
