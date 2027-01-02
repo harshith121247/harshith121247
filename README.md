@@ -42,9 +42,9 @@ Four bugs from building these, and what was actually causing them.
 | Project | What it does |
 | :--- | :--- |
 | **InventCite** | Describe an invention and it compares each part with existing patents and papers. I worked on search, ranking, claim charts and the claim-writing assistant (team project, private for now) |
-| **[Smart Home Security](https://github.com/harshith121247/smartHome)** | The real version of the camera above: draw a zone and get a Telegram photo when a person enters it |
+| **[Trespixel](https://github.com/harshith121247/Trespixel)** | The real version of the camera above: draw a zone and get a Telegram photo when a person enters it |
 | **[BookRevive](https://github.com/harshith121247/bookrevive)** | Gives a flat PDF a clickable outline, highlighted headings and a linked cheat sheet |
-| **[CampusPool](https://github.com/harshith121247/campuspool)** | Ride-sharing for Amrita Coimbatore students, where phone numbers stay hidden until the host accepts |
+| **[Autogether](https://github.com/harshith121247/Autogether)** | Ride-sharing for Amrita Coimbatore students, where phone numbers stay hidden until the host accepts |
 
 ## Equipment
 
